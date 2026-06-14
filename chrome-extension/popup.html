@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      width: 260px;
+      margin: 0;
+      padding: 14px;
+    }
+    h1 {
+      font-size: 13px;
+      font-weight: 600;
+      margin: 0 0 10px;
+    }
+    button {
+      width: 100%;
+      padding: 9px 12px;
+      font-size: 13px;
+      font-weight: 600;
+      border: none;
+      border-radius: 6px;
+      background: #2b6cff;
+      color: #fff;
+      cursor: pointer;
+    }
+    button:hover { background: #1f57d6; }
+    button:disabled { background: #9bb4e8; cursor: default; }
+    #status {
+      margin-top: 10px;
+      font-size: 12px;
+      min-height: 16px;
+      white-space: pre-wrap;
+    }
+    #status.ok { color: #1a8a3a; }
+    #status.err { color: #c0392b; }
+  </style>
+</head>
+<body>
+  <h1>1001Tracklists Copier</h1>
+  <button id="copy">Copy tracklist</button>
+  <div id="status"></div>
+  <script src="popup.js"></script>
+</body>
+</html>

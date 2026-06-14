@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "1001Tracklists Copier",
+  "version": "1.0.0",
+  "description": "Copies the track list (artist - title) from a 1001Tracklists page to the clipboard.",
+  "icons": {
+    "48": "icon-48.png",
+    "96": "icon-96.png"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "clipboardWrite"
+  ],
+  "action": {
+    "default_title": "Copy tracklist",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "48": "icon-48.png",
+      "96": "icon-96.png"
+    }
+  }
+}
